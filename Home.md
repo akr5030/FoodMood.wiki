@@ -1,11 +1,11 @@
-# Workflow
-
-## Initial setup
+# Initial setup
 
 Make sure that you've accepted the invitation to be a collaborator on the project by using the [invite page](https://github.com/redjen/FoodMood/invitations). 
 
 Download [Git Bash](https://help.github.com/articles/set-up-git/) or [GitHub Desktop](https://desktop.github.com/) then follow these instructions: https://help.github.com/articles/cloning-a-repository/
 
+
+# Workflow
 
 ## Writing code and making changes
 
