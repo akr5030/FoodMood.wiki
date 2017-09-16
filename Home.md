@@ -2,6 +2,10 @@
 
 ## Initial setup
 
+Make sure that you've accepted the invitation to be a collaborator on the project by using the [invite page](https://github.com/redjen/FoodMood/invitations). 
+
+Download [Git Bash](https://help.github.com/articles/set-up-git/) or [GitHub Desktop](https://desktop.github.com/) then follow these instructions: https://help.github.com/articles/cloning-a-repository/
+
 
 ## Writing code and making changes
 
@@ -11,12 +15,6 @@ You should sync (pull and rebase) from the remote repository frequently. This he
 
 
 ## Steps for the git CLI
-
-### Clone the repository
-
-Make sure that you've accepted the invitation to be a collaborator on the project by using the [invite page](https://github.com/redjen/FoodMood/invitations). 
-
-Download [Git Bash](https://help.github.com/articles/set-up-git/) or [GitHub Desktop](https://desktop.github.com/) then follow these instructions: https://help.github.com/articles/cloning-a-repository/
 
 ### Setup and making your changes
 
