@@ -49,6 +49,7 @@ You should sync (pull and rebase) from the remote repository frequently. This he
 ### Clean up your local repository
 1. Pull your change and other recent changes.
     `git checkout master`
+    `git fetch -p`
     `git pull`
-1. Delete the branch you created if desired.
+1. Delete the branch you created if desire
     `git branch -d YOURBRANCHNAME`
